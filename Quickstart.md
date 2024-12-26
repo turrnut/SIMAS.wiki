@@ -22,3 +22,66 @@ simas Main.csa
 Again replace `Main.csa` with the name of your generated `.csa` file. It should print `Hello, World!`.<br>
 Use the same process to execute any SIMAS programs in the future.<br>
 Congrats! You just wrote your first SIMAS program!
+## 2. Basic Operations
+
+Let's explore some basic operations in SIMAS.
+
+**Variables and Assignment:**
+
+* **Declaring a Variable:** In SIMAS, you don't explicitly declare variable types. You can simply assign a value to a variable, and its type will be inferred.
+
+* **Example:**
+
+```simas
+set num myNumber 10; 
+```
+
+This line declares a variable named `myNumber` and assigns the integer value `10` to it.
+
+**Arithmetic Operations:**
+
+* SIMAS supports basic arithmetic operations:
+
+    * `add`: Adds two numbers.
+    * `sub`: Subtracts two numbers.
+    * `mul`: Multiplies two numbers.
+    * `div`: Divides two numbers.
+
+* **Example:**
+
+```simas
+set num result 3;
+add num result 5;
+print result; 
+```
+
+This code will:
+1. Calculate `5 + 3` and store the result (8) in the `result` variable.
+2. Print the value of `result` to the console.
+## 3. Print statements
+There are a few different types of print statements in SIMAS
+1. `print`
+This prints a variable. Example:
+```
+set str myName Aarik;
+print myName;
+```
+2. `println`
+This prints a new line. Example:
+```
+println;
+```
+
+3. `printc`
+This prints a constant. Example:
+```
+printc Hello!;
+printc 10;
+printc false;
+```
+
+4. `prints`
+This prints a space. Example:
+```
+prints;
+```
