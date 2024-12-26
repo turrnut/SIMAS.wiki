@@ -2,8 +2,11 @@
 Welcome to the SIMAS programming language!
 SIMAS stands for **Sim**ple **As**sembly, a programming language with a syntax inspired heavily by Assembly. <br>
 SIMAS code, in files ending in `.simas`, compiles to `.csa` bytecode, which stands for **C**ompiled **S**imple **A**ssembly, which is then execued by the SIMAS runtime environment. <br>
+There are 3 basic types in SIMAS: [`bool`](https://github.com/turrnut/simas/wiki/bool), [`num`](https://github.com/turrnut/simas/wiki/num) and [`str`](https://github.com/turrnut/simas/wiki/str)<br>
+Each line of SIMAS starts with an instruction, followed by zero or more operands. Instructions and types are case-insensitive, and everything else are case-sensitive<br>
 To get started, download the latest release from the [release page](https://github.com/turrnut/simas/releases/), or `git clone` it locally and build it.
-It is recommended that you add both the executable `simasc`(compiler) and `simas`(runtime environment) to your PATH.
+It is recommended that you add both the executable `simasc`(compiler) and `simas`(runtime environment) to your PATH.<br><br>
+**Tip:** *If you're using Visual Studio Code(VS Code), you can install the [SIMAS Language Support](https://marketplace.visualstudio.com/items?itemName=turrnut.simas-vscode-extension) Extension for syntax highlighting and code completion*
 ## 1.Hello World!
 run `simas init myProject` in your command line, and you should see a project called myProject initialized, with some default this SIMAS code generated:
 ```simas
@@ -85,3 +88,28 @@ This prints a space. Example:
 ```
 prints;
 ```
+
+## 4. Comments
+Comments are ignored by the SIMAS runtime. They are designed for humans to read code easier. On SIMAS, comments are single-lined and starts with `@` and ends with `;`
+```simas
+@ This is a comment;
+```
+
+## 5. Please
+If you want to be polite to SIMAS, you can optionally add the keyword `PLEASE`(case-insensitive) in front of any instruction.
+```simas
+please printc Hello;
+```
+Does the exact same thing as
+```simas
+printc Hello;
+```
+`please` doesn't do anything, but it does make you a more polite programmer.
+
+## 6. Where do we go from here?
+This Quickstart is just the tip of the massive SIMAS iceberg. If you want to learn more, you can:
+1. read the [README.md](https://github.com/turrnut/simas/blob/main/README.md)
+2. contribute by open an [issue](https://github.com/turrnut/simas/issues) or a [pull request](https://github.com/turrnut/simas/pulls)
+3. explore the rest of the wiki
+<br>
+Lastly, if you enjoyed SIMAS, please consider starring this repo. Thanks!
