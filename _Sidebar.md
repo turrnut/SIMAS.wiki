@@ -1,0 +1,1 @@
+![SIMAS Logo](https://github.com/turrnut/SIMAS/blob/main/images/simas.png)
