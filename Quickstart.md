@@ -114,7 +114,10 @@ Does the exact same thing as
 ```simas
 printc Hello;
 ```
-`please` doesn't do anything, but it does make you a more polite programmer.
+> [!IMPORTANT]
+> `please` doesn't do anything, but it does make you a more polite programmer.
+> It is very important to be polite to everyone.
+>
 
 ## 6. Where do we go from here?
 This Quickstart is just the tip of the massive SIMAS iceberg. If you want to learn more, you can:
