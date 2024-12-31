@@ -11,7 +11,8 @@ to call this function, do:
 ```simas
 call myFunction;
 ```
-Note that you can write an infinite loop function by removing the `ret;` at the end of the function, but if you don't want an infinite loops, keep the `ret;`<br>
+> [!WARNING]
+> Note that you can write an infinite loop function by removing the `ret;` at the end of the function, but if you don't want an infinite loops, keep the `ret;`<br>
 ## Arguments
 Arguments are simple. The below function takes three arguments:
 ```simas
