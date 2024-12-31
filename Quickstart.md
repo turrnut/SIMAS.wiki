@@ -6,12 +6,19 @@ There are 3 basic types in SIMAS: [`bool`](https://github.com/turrnut/simas/wiki
 Each line of SIMAS starts with an instruction, followed by zero or more operands. Instructions and types are case-insensitive, and everything else are case-sensitive<br>
 To get started, download the latest release from the [release page](https://github.com/turrnut/simas/releases/), or `git clone` it locally and build it.
 It is recommended that you add both the executable `simasc`(compiler) and `simas`(runtime environment) to your PATH.<br><br>
-**Tip:** *If you're using Visual Studio Code(VS Code), you can install the [SIMAS Language Support](https://marketplace.visualstudio.com/items?itemName=turrnut.simas-vscode-extension) Extension for syntax highlighting and code completion*
+> [!TIP]
+> If you're using Visual Studio Code(VS Code), you can install the [SIMAS Language Support](https://marketplace.visualstudio.com/items?itemName=turrnut.simas-vscode-extension) Extension for syntax highlighting and code completion
+
 ## 1.Hello World!
 run `simas init myProject` in your command line, and you should see a project called myProject initialized, with some default this SIMAS code generated:
 ```simas
 PRINTC Hello World!;
 ```
+> [!NOTE]
+> It is case-insensitive for instructions(like `printc`) and data types. But for everything else, capitalization matters.
+> By convention, it is good practice to all-caps your instructions and data types.
+>
+
 Alternatively, you can just create a file with the contents above. <br>
 To run it, enter the following in your command line:
 ```
@@ -61,6 +68,9 @@ print result;
 This code will:
 1. Calculate `5 + 3` and store the result (8) in the `result` variable.
 2. Print the value of `result` to the console.
+> [!CAUTION]
+> Please put one space and one space only between operands and instructions, as well as between operands themselves. If more than one space is entered, unexpected behavior might occur
+
 ## 3. Print statements
 There are a few different types of print statements in SIMAS
 1. `print`
