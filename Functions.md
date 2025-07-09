@@ -30,7 +30,7 @@ To call the function:
 ```simas
 call addThree c 10 c 20 c 30;
 ```
-The `c` specify that it is a `num` or `str` constant. Alternatively, you can put `b` for boolean constants and `v` for variable names. Although in this specific use case, only `c` and `v` is appropriate.<br>
+The `c` specify that it is a `num` or `str` constant(without spaces). Alternatively, you can put `b` for boolean constants and `v` for variable names. Although in this specific use case, only `c` and `v` is appropriate.<br>
 Example usage of `v`:
 ```simas
 set num myNumber 3;
