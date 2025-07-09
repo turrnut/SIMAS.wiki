@@ -38,7 +38,7 @@ Let's explore some basic operations in SIMAS.
 
 **Variables and Assignment:**
 
-* **Declaring a Variable:** In SIMAS, you don't explicitly declare variable types. You can simply assign a value to a variable, and its type will be inferred.
+* **Declaring a Variable:** In SIMAS, you need to provide a type, a name, and a value to initialize a variable.
 
 * **Example:**
 
