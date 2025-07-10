@@ -34,7 +34,7 @@ call sq v variable;
 @ either way works;
 ```
 > [!NOTE]
-> In SIMAS 2.2 or earlier, you could use `c` for string constants. However, now it is best practice to use `v` for strings.
+> In SIMAS 2.2 or earlier, you could use `c` for string constants. However, now it is best practice to use `v` for strings. This only applies to parameters and not return values
 
 The `c` specify that it is a `num` constant. Alternatively, you can put `b` for boolean constants and `v` for variable names. Although in this specific use case, only `c` and `v` is appropriate.<br>
 Example usage of `v`:
