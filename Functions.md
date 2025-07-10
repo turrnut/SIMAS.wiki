@@ -16,21 +16,27 @@ call myFunction;
 ## Arguments
 Arguments are simple. The below function takes three arguments:
 ```simas
-fun addThree 3;
+fun sq 1;
   set num result 0;
   @ $0 is the first argument, and $1 is the second, and so on;
   add num result $0;
-  add num result $1;
-  add num result $2;
+  mul num result result;
   print result;
   ret;
 end fun;
 ```
 To call the function:
 ```simas
-call addThree c 10 c 20 c 30;
+call sq c 10;
+@ or;
+set num variable 10;
+call sq v variable;
+@ either way works;
 ```
-The `c` specify that it is a `num` or `str` constant(without spaces). Alternatively, you can put `b` for boolean constants and `v` for variable names. Although in this specific use case, only `c` and `v` is appropriate.<br>
+> [!NOTE]
+> In SIMAS 2.2 or earlier, you could use `c` for string constants. However, now it is best practice to use `v` for strings.
+
+The `c` specify that it is a `num` constant. Alternatively, you can put `b` for boolean constants and `v` for variable names. Although in this specific use case, only `c` and `v` is appropriate.<br>
 Example usage of `v`:
 ```simas
 set num myNumber 3;
