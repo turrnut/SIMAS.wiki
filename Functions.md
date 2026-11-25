@@ -12,14 +12,14 @@ to call this function, do:
 call myFunction;
 ```
 > [!WARNING]
-> Note that you can write an infinite loop function by removing the `ret;` at the end of the function, but if you don't want an infinite loops, keep the `ret;`<br>
+> Note that you can write an infinite loop function by removing the `ret;` at the end of the function, but if you don't want an infinite loop, keep the `ret;`<br>
 ## Arguments
 Arguments are simple. The below function takes three arguments:
 ```simas
 fun sq 1;
   set num result 0;
-  @ $0 is the first argument, and $1 is the second, and so on;
-  add num result $0;
+  @ $1 is the first argument, and $1 is the second, and so on;
+  add num result $1;
   mul num result result;
   print result;
   ret;
