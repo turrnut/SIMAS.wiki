@@ -1,1 +1,1 @@
-Copyright (c) 2024-2025 Turrnut
+Copyright (c) 2024-2026 Turrnut
